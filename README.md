@@ -52,7 +52,7 @@ The **multi-cloud observability market** is estimated at **$15–20B+ ARR (2024)
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[Grafana](https://github.com/grafana/grafana)** | [![Stars](https://img.shields.io/github/stars/grafana/grafana?style=social)](https://github.com/grafana/grafana/stargazers) | Industry-standard open-source visualization & alerting platform querying Prometheus, Loki, Tempo, CloudWatch, Azure Monitor, Cloud Monitoring in one pane. |
 | **[Prometheus](https://github.com/prometheus/prometheus)** | [![Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social)](https://github.com/prometheus/prometheus/stargazers) | CNCF graduated time-series monitoring system and PromQL query engine powering cloud-native infrastructure & Kubernetes metrics collection. |
